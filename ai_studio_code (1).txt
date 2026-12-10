@@ -1,0 +1,40 @@
+# 🎮 Rubens Arcade
+
+A sleek, dark-themed unblocked games portal. Built with pure HTML5, modern CSS3, and vanilla JavaScript with zero dependencies.
+
+---
+
+## ✨ Features
+
+- **Cyber-Themed UI:** Radial dark gradient, glowing neon cyan/magenta branding, and glassmorphic cards.
+- **Search & Filters:** Real-time search bar and category filtering.
+- **In-Browser Player Modal:** Play games directly in an iframe modal with Fullscreen and `Esc` key controls.
+- **External JSON Database:** Easy to add, modify, or remove games via `games.json`.
+- **GitHub Pages Ready:** Deploys in one click to GitHub Pages with zero build steps.
+
+---
+
+## 🚀 Live Deployment (GitHub Pages)
+
+1. Go to **Settings** > **Pages** in this repository.
+2. Under **Branch**, select `main` (or `master`) and `/ (root)`.
+3. Click **Save**.
+4. Your arcade will be live at: `https://<your-username>.github.io/rubens-arcade/`
+
+---
+
+## 🕹️ Adding More Games
+
+Open `games.json` and add a new object to the list:
+
+```json
+{
+  "id": "game-slug",
+  "title": "Game Title",
+  "category": "arcade",
+  "rating": "98%",
+  "description": "Short description of the game.",
+  "tags": ["tag1", "tag2"],
+  "thumbnail": "https://url-to-thumbnail.jpg",
+  "iframe": "<iframe src=\"https://game-embed-url.com/\" frameborder=\"0\" allowfullscreen></iframe>"
+}

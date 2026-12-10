@@ -1,0 +1,12 @@
+[
+  {
+    "id": "minecraft",
+    "title": "Minecraft",
+    "category": "strategy",
+    "rating": "99%",
+    "description": "Build and explore blocky worlds",
+    "tags": ["minecraft", "building", "sandbox"],
+    "thumbnail": "https://images.unsplash.com/photo-1566577739112-5180d4bf9390?w=600&q=80",
+    "iframe": "<iframe src=\"https://classic.minecraft.net/\" frameborder=\"0\" allowfullscreen></iframe>"
+  }
+]
